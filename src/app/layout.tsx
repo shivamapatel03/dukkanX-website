@@ -1,10 +1,19 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
+  display: "swap",
+});
+
+const forum = localFont({
+  src: "./fonts/Forum-Regular.ttf",
+  weight: "400",
+  style: "normal",
+  variable: "--font-forum",
   display: "swap",
 });
 
@@ -20,7 +29,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} dark`}>
+    <html lang="en" className={`${inter.variable} ${forum.variable} dark`}>
       <body className="min-h-screen overflow-x-hidden bg-[#000000] text-white antialiased selection:bg-[#A3F45B] selection:text-black">
         {children}
       </body>

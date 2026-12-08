@@ -14,6 +14,10 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+.font-forum {
+  font-family: var(--font-forum), Georgia, serif;
+}
+
 @keyframes dukkan-border-walk {
   0% {
     transform: translate(-50%, -50%) rotate(0deg);

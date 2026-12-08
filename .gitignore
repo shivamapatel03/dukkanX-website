@@ -22,3 +22,5 @@ pnpm-debug.log*
 *.tsbuildinfo
 next-env.d.ts
 /frame.png
+/aiicon.png
+/Forum-Regular.ttf
