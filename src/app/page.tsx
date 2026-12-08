@@ -55,7 +55,7 @@ export default async function HomePage() {
           <img
             src="/frame.png"
             alt="DukaanX App Preview"
-            className="relative z-10 w-[min(158vw,680px)] max-w-none select-none sm:w-[700px] md:w-[740px] lg:w-[780px]"
+            className="relative z-10 w-[min(134vw,600px)] max-w-none -translate-x-[5.6%] select-none sm:w-[680px] md:w-[740px] lg:w-[780px]"
             draggable={false}
           />
         </div>
