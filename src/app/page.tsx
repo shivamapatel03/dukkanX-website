@@ -1,5 +1,6 @@
 import React from "react";
 import { AnnouncementPopup } from "@/components/AnnouncementPopup";
+import { MeetDukkanAiShowcase } from "@/components/MeetDukkanAiShowcase";
 import { ThemeBorderButton } from "@/components/ThemeBorderButton";
 import { fetchWebsiteAnnouncementsFromAdmin } from "@/lib/announcements";
 
@@ -58,30 +59,7 @@ export default async function HomePage() {
       </section>
 
       {/* Final Section: Meet DukkanAI Showcase */}
-      <section className="relative flex w-full flex-col items-center overflow-hidden bg-[#000000] px-5 pt-20 sm:px-6 sm:pt-28">
-        <h2 className="font-forum relative z-20 text-center text-[28px] font-normal leading-[1.15] tracking-[0.01em] text-white sm:text-[34px] md:text-[38px]">
-          Meet DukkanAI
-        </h2>
-
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute bottom-[-160px] left-1/2 z-0 h-[440px] w-[440px] -translate-x-1/2 sm:bottom-[-200px] sm:h-[560px] sm:w-[560px]"
-          style={{
-            background:
-              "radial-gradient(circle at center, rgba(22, 163, 74, 0.56) 0%, rgba(25, 185, 7, 0.24) 36%, rgba(22, 163, 74, 0.06) 58%, rgba(0, 0, 0, 0) 74%)",
-          }}
-        />
-
-        <div className="relative z-10 mt-8 flex h-[172px] w-full max-w-[340px] items-start justify-center overflow-hidden sm:mt-10 sm:h-[226px] sm:max-w-[440px] md:h-[258px] md:max-w-[500px]">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src="/aiicon.png"
-            alt="DukkanAI"
-            className="h-[320px] w-[320px] max-w-none select-none sm:h-[420px] sm:w-[420px] md:h-[480px] md:w-[480px]"
-            draggable={false}
-          />
-        </div>
-      </section>
+      <MeetDukkanAiShowcase />
 
       {/* Admin-Controlled Floating Bottom Announcement Popup */}
       <AnnouncementPopup initialPopup={data.popup} />

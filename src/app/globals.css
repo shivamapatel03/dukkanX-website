@@ -116,3 +116,18 @@ body {
   transform-origin: 196px 152px;
   animation: dukkan-empty-dot-float 2.8s ease-in-out 1.4s infinite;
 }
+
+@keyframes dukkan-ai-rotate-once {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.dukkan-ai-spin-once {
+  transform-origin: center center;
+  animation: dukkan-ai-rotate-once 3.2s cubic-bezier(0.22, 1, 0.36, 1) 1 forwards;
+  will-change: transform;
+}

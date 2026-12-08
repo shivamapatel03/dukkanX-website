@@ -23,4 +23,5 @@ pnpm-debug.log*
 next-env.d.ts
 /frame.png
 /aiicon.png
+/aiicon.svg
 /Forum-Regular.ttf
