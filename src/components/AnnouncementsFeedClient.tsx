@@ -2,6 +2,7 @@
 
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
+import { AltArrowLeftIcon } from "@solar-icons/react/outline/alt-arrow-left";
 import { ArrowRightUpIcon } from "@solar-icons/react/outline/arrow-right-up";
 import { NoAnnouncementsEmptyIllustration } from "@/components/NoAnnouncementsEmptyIllustration";
 import { ThemeBorderButton } from "@/components/ThemeBorderButton";
@@ -70,13 +71,14 @@ export function AnnouncementsFeedClient({
       </div>
 
       <div className="relative z-10 mx-auto max-w-3xl px-5 py-10 sm:px-6 sm:py-16">
-        {/* Top Minimal Text Navigation */}
+        {/* Top Minimal Back Icon */}
         <header>
           <Link
             href="/"
-            className="text-sm font-medium text-zinc-400 transition-colors hover:text-white"
+            aria-label="Back to Home"
+            className="inline-flex items-center justify-center text-zinc-400 transition-colors hover:text-white"
           >
-            Back to Home
+            <AltArrowLeftIcon size={22} />
           </Link>
         </header>
 
