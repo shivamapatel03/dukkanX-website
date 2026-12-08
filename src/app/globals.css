@@ -117,7 +117,7 @@ body {
   animation: dukkan-empty-dot-float 2.8s ease-in-out 1.4s infinite;
 }
 
-@keyframes dukkan-ai-rotate-once {
+@keyframes dukkan-ai-rotate-cw {
   0% {
     transform: rotate(0deg);
   }
@@ -126,8 +126,25 @@ body {
   }
 }
 
-.dukkan-ai-spin-once {
-  transform-origin: center center;
-  animation: dukkan-ai-rotate-once 3.2s cubic-bezier(0.22, 1, 0.36, 1) 1 forwards;
+@keyframes dukkan-ai-rotate-ccw {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(-360deg);
+  }
+}
+
+.dukkan-ai-petals-upper {
+  transform-box: view-box;
+  transform-origin: 120px 120px;
+  animation: dukkan-ai-rotate-cw 3.8s cubic-bezier(0.22, 1, 0.36, 1) 1 forwards;
+  will-change: transform;
+}
+
+.dukkan-ai-petals-bottom {
+  transform-box: view-box;
+  transform-origin: 120px 120px;
+  animation: dukkan-ai-rotate-ccw 3.8s cubic-bezier(0.22, 1, 0.36, 1) 1 forwards;
   will-change: transform;
 }

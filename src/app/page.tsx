@@ -56,6 +56,16 @@ export default async function HomePage() {
             draggable={false}
           />
         </div>
+
+        {/* Bottom-to-Top Pure Black Gradient Fade */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-x-0 bottom-0 z-20 h-28 sm:h-36 md:h-40"
+          style={{
+            background:
+              "linear-gradient(to top, #000000 0%, #000000 18%, rgba(0, 0, 0, 0.85) 48%, rgba(0, 0, 0, 0.35) 78%, rgba(0, 0, 0, 0) 100%)",
+          }}
+        />
       </section>
 
       {/* Final Section: Meet DukkanAI Showcase */}
