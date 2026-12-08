@@ -1,5 +1,6 @@
 import React from "react";
 import { AnnouncementPopup } from "@/components/AnnouncementPopup";
+import { HighlightText } from "@/components/HighlightText";
 import { MeetDukkanAiShowcase } from "@/components/MeetDukkanAiShowcase";
 import { ThemeBorderButton } from "@/components/ThemeBorderButton";
 import { fetchWebsiteAnnouncementsFromAdmin } from "@/lib/announcements";
@@ -16,7 +17,9 @@ export default async function HomePage() {
         {/* Centered Hero Copy & CTA */}
         <div className="relative z-20 mx-auto flex max-w-[340px] flex-col items-center text-center sm:max-w-[540px]">
           <h1 className="text-[22px] font-semibold leading-[1.24] tracking-[-0.025em] text-white sm:text-[28px] md:text-[31px]">
-            One app to manage billing, products, sales and your business growth.
+            One app to manage{" "}
+            <HighlightText>billing, products, sales</HighlightText> and your
+            business growth.
           </h1>
 
           <div className="mt-5 sm:mt-6">

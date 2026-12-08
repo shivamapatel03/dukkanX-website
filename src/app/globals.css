@@ -148,3 +148,24 @@ body {
   animation: dukkan-ai-rotate-ccw 6.5s ease-in-out 1 forwards;
   will-change: transform;
 }
+
+.dukkan-scroll-highlight {
+  color: transparent;
+  background-image: linear-gradient(
+    90deg,
+    #a3f45b 0%,
+    #a3f45b 44%,
+    #ffffff 56%,
+    #ffffff 100%
+  );
+  background-size: 230% 100%;
+  background-position: 100% 0;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: background-position 1.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dukkan-scroll-highlight[data-active="true"] {
+  background-position: 0% 0;
+}

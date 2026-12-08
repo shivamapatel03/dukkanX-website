@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useEffect, useRef, useState } from "react";
+import { HighlightText } from "@/components/HighlightText";
 
 export function MeetDukkanAiShowcase() {
   const sectionRef = useRef<HTMLElement | null>(null);
@@ -35,7 +36,10 @@ export function MeetDukkanAiShowcase() {
       className="relative flex w-full flex-col items-center overflow-hidden bg-[#000000] px-5 pt-16 sm:px-6 sm:pt-24"
     >
       <h2 className="font-forum relative z-20 text-center text-[26px] font-normal leading-[1.15] tracking-[0.01em] text-white sm:text-[32px] md:text-[36px]">
-        Meet DukkanAI
+        Meet{" "}
+        <HighlightText active={hasEntered} delayMs={150}>
+          DukkanAI
+        </HighlightText>
       </h2>
 
       <div
