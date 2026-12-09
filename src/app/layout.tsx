@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 import localFont from "next/font/local";
 import { SmoothScrollProvider } from "@/components/SmoothScrollProvider";
@@ -19,9 +19,18 @@ const forum = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "DukaanX — Smart Billing, Inventory & Business Growth",
+  title: "DukkanX — Smart Billing, Inventory & Business Growth",
   description:
     "One app to manage billing, products, sales and your business growth.",
+  icons: {
+    icon: [{ url: "/logo.png", type: "image/png" }],
+    shortcut: ["/logo.png"],
+    apple: [{ url: "/logo.png", type: "image/png" }],
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#000000",
 };
 
 export default function RootLayout({
